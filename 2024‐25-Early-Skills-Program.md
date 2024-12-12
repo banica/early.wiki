@@ -33,3 +33,56 @@ Below is a list of 24 project themes designed to align with the objectives of th
 | 22    | Biometric Access Control               | Create secure access systems using facial recognition or fingerprint scanning.   |
 | 23    | Self-Sustaining Smart Homes            | Design homes that produce and store their own energy and resources.              |
 | 24    | Collaborative Robotics in Smart Homes | Integrate robots to perform complex, coordinated household tasks.                |
+
+
+# **Early Skills Program**  
+
+The **Early Skills Program** is an initiative designed to provide high school students with hands-on experience working on real-world research projects in collaboration with PhD students at Politehnica University of Bucharest.  
+
+---
+
+## **How the Program Works**  
+
+### **1. Team Formation**  
+- Teams will consist of **2 to 6 students**.  
+- Each team will be guided by a PhD mentor specializing in domotics.  
+
+---
+
+### **2. Initial Project Presentation**  
+At the start of the program, each team will prepare a **project proposal presentation**, which must include:  
+1. **Project Vision**  
+   - A description of how the final project will function and contribute to the research goals.  
+2. **Phases and Milestones**  
+   - A timeline with clearly defined development stages.  
+3. **Tasks and Responsibilities**  
+   - A breakdown of tasks, indicating team members’ responsibilities.  
+4. **Expected Results**  
+   - Measurable objectives and goals for the project.  
+5. **Challenges and Solutions**  
+   - An analysis of potential challenges and proposed strategies to overcome them.  
+
+---
+
+### **3. Development Phase**  
+- Teams will work collaboratively on their projects based on their initial plan.  
+- Participants will have access to tools and resources provided by Politehnica University’s research centers.  
+- Mentors will provide guidance and feedback throughout the development phase.  
+
+---
+
+### **4. Progress Checkpoints**  
+- Teams will participate in regular progress reviews to:  
+  - Update mentors on milestones achieved.  
+  - Discuss adjustments to the project plan, if necessary.  
+
+---
+
+### **5. Final Project Delivery**  
+At the end of the program, each team will present a **working project prototype**. Deliverables include:  
+1. **Functional and Tested Prototype**  
+   - A project ready for implementation as part of ongoing research.  
+2. **Documentation**  
+   - A detailed report covering the development process, outcomes, and potential future directions.  
+
+---
