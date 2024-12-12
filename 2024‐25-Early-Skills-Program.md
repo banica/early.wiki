@@ -1,4 +1,4 @@
-The **Early Skills Program** is an innovative initiative designed for high school students to collaborate with research centers from **Politehnica University of Bucharest**. The program is led by **doctoral students** specializing in Smart Home Automation and aims to integrate high school participants into real-world research projects.
+The **Early Skills Program** is an initiative designed for **high school students** to collaborate with research centers from **Politehnica University of Bucharest**. The program is led by **doctoral students** specializing in **Smart Home Automation** and aims to integrate high school participants into real-world research projects.
 
 Participants will engage in hands-on activities, learning cutting-edge technologies and methodologies while contributing directly to the doctoral projects of their mentors. **By the end of the program, students are required to deliver a functional project** that will be implemented as part of the ongoing research efforts.
 
