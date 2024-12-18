@@ -1,21 +1,28 @@
 # General Questions
+
 1. What is the Early Skills Program?
+
 The Early Skills Program is an initiative that gives high school students the opportunity to collaborate with research centers at Politehnica University of Bucharest. Guided by PhD students, participants work on real-world research projects in the field of Smart Home Automation.
 
 2. Who can join the program?
+
 High school students with a keen interest in technology, automation, and problem-solving are welcome to join.
 
 3. What is the duration of the program?
+
 The program’s timeline will be shared during the initial orientation. Generally, it spans several weeks to allow sufficient time for project development and collaboration.
 
 4. How much does it cost to participate?
+
 Participation in the program is free. However, students may need to arrange their own transportation to the university or cover personal costs.
 
 5. Where does the program take place?
+
 Activities take place at Politehnica University of Bucharest’s research centers.
 
 # Project and Mentorship
 6. How are teams formed?
+
 Teams are composed of 2 to 6 students and are guided by a PhD mentor specializing in Smart Home Automation.
 
 7. Can students choose their project themes?
