@@ -2,12 +2,12 @@
 
 | Nr. | Nume                       | Clasa    |
 |-----|----------------------------|----------|
-| 1   | Oancea Vlad Alexandru      | 10B      |
-| 2   | Ilinca Rares Andrei        | 10B      |
-| 3   | Miron Rares Florin         | 10B      |
-| 4   | Mocanu Robert              | 10B      |
-| 5   | Stroe Mihail Alexandru     | X B      |
-| 6   | Ștefan Raluca-Andreea      | X A      |
-| 7   | Toader Ioan-Alexandru      | X A      |
-| 8   | Toma Darius-Andrei         | 10A      |
-| 9   | Zanfir Andreea Larisa      | 10A      |
+| 1   | Oancea Vlad Alexandru      | XB      |
+| 2   | Ilinca Rares Andrei        | XB      |
+| 3   | Miron Rares Florin         | XB      |
+| 4   | Mocanu Robert              | XB      |
+| 5   | Stroe Mihail Alexandru     | XB      |
+| 6   | Ștefan Raluca-Andreea      | XA      |
+| 7   | Toader Ioan-Alexandru      | XA      |
+| 8   | Toma Darius-Andrei         | XA      |
+| 9   | Zanfir Andreea Larisa      | XA      |
