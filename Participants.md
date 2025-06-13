@@ -15,11 +15,11 @@
 
 # Colegiul National Tudor Vladimirescu, Bucuresti
 
-| Nr. | Nume                       | Clasa    |
-|-----|----------------------------|----------|
-| 1   | Burlacu Rares Matei        | IXA      | AI
-| 2   | Paslaru Vlad               | IXA      | AI
-| 3   | Geanta Andrei Cristian     | XA      | Web
+| Nr. | Nume                       | Clasa    | |
+|-----|----------------------------|----------| -- | 
+| 1   | Burlacu Rares Matei        | IXA      | AI |
+| 2   | Paslaru Vlad               | IXA      | AI |
+| 3   | Geanta Andrei Cristian     | XA      | Web |
 | 4   | Tudose Ioan Stefan         | XA      | Web
 | 5   | Anita Alexandru Nicolae    | XA      | Network & Security
 | 6   | Micu Razvan Doru           | IXA      | Multimedia
