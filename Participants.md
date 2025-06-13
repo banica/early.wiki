@@ -17,12 +17,12 @@
 
 | Nr. | Nume                       | Clasa    |
 |-----|----------------------------|----------|
-| 1   | Burlacu Rares Matei        | IXA      |
-| 2   | Paslaru Vlad               | IXA      |
-| 3   | Geanta Andrei Cristian     | XA      |
-| 4   | Tudose Ioan Stefan         | XA      |
-| 5   | Anita Alexandru Nicolae    | XA      |
-| 6   | Micu Razvan Doru           | IXA      |
-| 7   | Mircea Rares Nikolas       | IXA      |
-| 8   | Barsan Matei               | IXA      |
+| 1   | Burlacu Rares Matei        | IXA      | AI
+| 2   | Paslaru Vlad               | IXA      | AI
+| 3   | Geanta Andrei Cristian     | XA      | Web
+| 4   | Tudose Ioan Stefan         | XA      | Web
+| 5   | Anita Alexandru Nicolae    | XA      | Network & Security
+| 6   | Micu Razvan Doru           | IXA      | Multimedia
+| 7   | Mircea Rares Nikolas       | IXA      | Multimedia
+| 8   | Barsan Matei               | IXA      | Multimedia
 | 9   |       |       |
