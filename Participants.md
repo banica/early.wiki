@@ -11,3 +11,18 @@
 | 7   | Toader Ioan-Alexandru      | XA      |
 | 8   | Toma Darius-Andrei         | XA      |
 | 9   | Zanfir Andreea Larisa      | XA      |
+
+
+# Colegiul National Tudor Vladimirescu, Bucuresti
+
+| Nr. | Nume                       | Clasa    |
+|-----|----------------------------|----------|
+| 1   | Burlacu Rares Matei        | IXA      |
+| 2   | Paslaru Vlad               | IXA      |
+| 3   | Geanta Andrei Cristian     | XA      |
+| 4   | Tudose Ioan Stefan         | XA      |
+| 5   | Anita Alexandru Nicolae    | XA      |
+| 6   | Micu Razvan Doru           | IXA      |
+| 7   | Mircea Rares Nikolas       | IXA      |
+| 8   | Barsan Matei               | IXA      |
+| 9   |       |       |
