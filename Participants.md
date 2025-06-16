@@ -39,4 +39,4 @@
 | 6   | Ștefan Raluca-Andreea      | XA     |
 | 7   | Toader Ioan-Alexandru      | XA     |
 | 8   | Toma Darius-Andrei         | XA     |
-| 9   | Zanfir Andreea Larisa      | XA     |
+| 9   | Zamfir Andreea Larisa      | XA     |
