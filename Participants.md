@@ -25,4 +25,4 @@
 | 6   | Micu Razvan Doru           | IXA      | Multimedia
 | 7   | Mircea Rares Nikolas       | IXA      | Multimedia
 | 8   | Barsan Matei               | IXA      | Multimedia
-| 9   |       |       |
+| 9   | Popovici Bianca      | IXA      |
