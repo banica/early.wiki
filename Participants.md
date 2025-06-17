@@ -26,6 +26,11 @@
 | 7   | Mircea Rares Nikolas       | IXA      | Multimedia
 | 8   | Barsan Matei               | IXA      | Multimedia
 | 9   | Popovici Bianca      | IXA      |
+| 10   | Ion Tudor Laurentiu           | IXB      | Networking & Security & Hardware |
+| 7   | Balaban Eva        | IXB      | Multimedia (Creativitate)|
+| 8   | Bouleanu Teodora               | IXB    | Multimedia + Franceza |
+| 9   | Mogos Ariana      | IXC      | Prototyping (Practic)
+
 
 # Colegiul National Bogdan Petriceicu Hasdeu, Buzau
 
