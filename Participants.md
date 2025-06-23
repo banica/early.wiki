@@ -25,7 +25,7 @@
 | 6   | Micu Razvan Doru           | IXA      | Multimedia
 | 7   | Mircea Rares Nikolas       | IXA      | Multimedia
 | 8   | Barsan Matei               | IXA      | Multimedia
-| 9   | Popovici Bianca      | IXA      |
+| 9   | Popovici Bianca      | IXA      | Electronics
 | 10   | Ion Tudor Laurentiu           | IXB      | Networking & Security & Hardware |
 | 7   | Balaban Eva        | IXB      | Multimedia (Creativitate)|
 | 8   | Bouleanu Teodora               | IXB    | Multimedia + Franceza |
